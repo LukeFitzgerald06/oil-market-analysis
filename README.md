@@ -2,7 +2,7 @@
 
 How did the 2026 US–Iran conflict affect Brent crude prices and volatility, and how does it compare with the 2022 Russia–Ukraine shock?
 
-📄 **Full write-up:** [brent_hormuz_analysis.pdf](brent_hormuz_analysis.pdf)
+📄 **Full write-up:** [brent_hormuz_analysis.pdf](paper/brent_hormuz_analysis.pdf)
 
 ## Key findings
 * **Volatility rose 3.7× during the blockade.** The standard deviation of daily returns went from 1.8% before the conflict to 6.7% during it (28 Feb – 17 Apr 2026), and has stayed at about 1.9× the pre-conflict level (3.4%) since the reopening.
@@ -12,8 +12,8 @@ How did the 2026 US–Iran conflict affect Brent crude prices and volatility, an
 
 ## Data
 Daily Brent crude spot prices (FRED series [`DCOILBRENTEU`](https://fred.stlouisfed.org/series/DCOILBRENTEU), from the U.S. Energy Information Administration).
-* `Oil.csv` — 1 year of daily prices, Jul 2025 – Jul 2026
-* `5Y_Oil_Prices.csv` — 5 years of daily prices, Jul 2021 – Jul 2026
+* `data/Oil.csv` — 1 year of daily prices, Jul 2025 – Jul 2026
+* `data/5Y_Oil_Prices.csv` — 5 years of daily prices, Jul 2021 – Jul 2026
 
 FRED records missing days as `.`; these are dropped.
 
@@ -32,11 +32,11 @@ FRED records missing days as `.`; these are dropped.
 
 ## Data Visualisation
 
-![Brent crude over five years, with the 2022 and 2026 shocks shaded](brent_5y_comparison.png)
+![Brent crude over five years, with the 2022 and 2026 shocks shaded](figures/brent_5y_comparison.png)
 
 *The 2026 spike was far larger than 2022's (+94% vs +34% above the pre-shock price), yet Brent was back at its pre-conflict level within four months; after the 2022 invasion it took about six months to settle sustainably below its pre-invasion price.*
 
-![Pre-conflict trend in Brent alongside UBS's June 2026 forecast](brent_trend_ubs_forecast.png)
+![Pre-conflict trend in Brent alongside UBS's June 2026 forecast](figures/brent_trend_ubs_forecast.png)
 
 *A linear fit over Oct 2022 – Feb 2026 shows Brent falling about $6.6/bbl a year (R² = 0.57). UBS's June 2026 forecast sits well above that trend through mid-2027 (around $80–85 against a trend value near $57), implying UBS expects prices to stay elevated.*
 
@@ -48,8 +48,10 @@ jupyter notebook Oil_Prices.ipynb
 Then run all cells from the top.
 
 ## Files
-* `Oil_Prices.ipynb` — analysis notebook
-* `brent_hormuz_analysis.pdf` — full write-up
-* `Oil.csv`, `5Y_Oil_Prices.csv` — price data
-* `brent_5y_comparison.png`, `brent_trend_ubs_forecast.png` — figures
-* `requirements.txt` — Python dependencies
+```
+├── Oil_Prices.ipynb      analysis notebook
+├── requirements.txt      Python dependencies
+├── data/                 Brent price data (1-year and 5-year)
+├── figures/              charts used in this README
+└── paper/                full write-up (PDF)
+```
