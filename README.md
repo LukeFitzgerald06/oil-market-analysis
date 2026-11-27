@@ -29,10 +29,10 @@ To run this project locally, ensure you have Jupyter and Pandas installed, then 
 
 ## Visualizations
 
-![Brent crude over five years, with the 2022 and 2026 shocks shaded](figures/brent_5y_comparison.png)
+![Brent crude over five years, with the 2022 and 2026 shocks shaded](brent_5y_comparison.png)
 
 *The 2026 spike was far larger than 2022's (+94% vs +34% above the pre-shock price), yet Brent was back at its pre-conflict level within four months; after the 2022 invasion it took about six months to settle sustainably below its pre-invasion price.*
 
-![Pre-conflict trend in Brent alongside UBS's June 2026 forecast](figures/brent_trend_ubs_forecast.png)
+![Pre-conflict trend in Brent alongside UBS's June 2026 forecast](brent_trend_ubs_forecast.png)
 
 *A linear fit over Oct 2022 – Feb 2026 shows Brent falling about $6.6/bbl a year (R² = 0.57). UBS's June 2026 forecast sits well above that trend through mid-2027 (around $80–85 against a trend value near $57), implying UBS expects prices to stay elevated.*
