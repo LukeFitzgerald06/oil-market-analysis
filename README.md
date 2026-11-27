@@ -31,7 +31,7 @@ FRED records missing days as `.`; these are dropped.
 * **The trend is a simple linear fit** that explains just over half the variance (R² = 0.57) and leaves out supply, demand and inventory data.
 * **Volatility figures depend on the window boundaries** chosen for the blockade.
 
-## Visualizations
+## Data Visualisation
 
 ![Brent crude over five years, with the 2022 and 2026 shocks shaded](brent_5y_comparison.png)
 
