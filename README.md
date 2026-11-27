@@ -2,7 +2,7 @@
 
 How did the 2026 US–Iran conflict affect Brent crude prices and volatility, and how does it compare with the 2022 Russia–Ukraine shock?
 
-📄 **Full write-up:** [brent-hormuz-analysis.pdf](brent-hormuz-analysis.pdf)
+📄 **Full write-up:** [brent_hormuz_analysis.pdf](brent_hormuz_analysis.pdf)
 
 ## Key findings
 * **Volatility rose 3.7× during the blockade.** The standard deviation of daily returns went from 1.8% before the conflict to 6.7% during it (28 Feb – 17 Apr 2026), and has stayed at about 1.9× the pre-conflict level (3.4%) since the reopening.
