@@ -50,7 +50,7 @@ Then run all cells from the top.
 
 ## Files
 * `Oil_Prices.ipynb` — analysis notebook
-* `brent-hormuz-analysis.pdf` — full write-up
+* `brent_hormuz_analysis.pdf` — full write-up
 * `Oil.csv`, `5Y_Oil_Prices.csv` — price data
 * `brent_5y_comparison.png`, `brent_trend_ubs_forecast.png` — figures
 * `requirements.txt` — Python dependencies
