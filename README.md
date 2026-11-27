@@ -1,31 +1,35 @@
-# Oil Market Analysis
+# Oil Market Analysis: the 2026 Strait of Hormuz Blockade
 
-An exploratory data analysis project evaluating the consequences of the US-Iran conflict on Brent crude oil prices, with both market volatility and price fluctuations.
+How did the 2026 US–Iran conflict affect Brent crude prices and volatility, and how does it compare with the 2022 Russia–Ukraine shock?
 
-## Table of contents
-* [General info](#general-info)
-* [Technologies](#technologies)
-* [Files in Repository](#files-in-repository)
-* [Setup & Usage](#setup--usage)
-* [Visualizations](#visualizations)
+📄 **Full write-up:** [brent-hormuz-analysis.pdf](brent-hormuz-analysis.pdf)
 
-## General info
-This repository contains quantitative analysis of Brent crude oil market dynamics. The project processes historical price datasets to analyze trends, assess structural shifts, and visualize price movements.
+## Key findings
+* **Volatility rose 3.7× during the blockade.** The standard deviation of daily returns went from 1.8% before the conflict to 6.7% during it (28 Feb – 17 Apr 2026), and has stayed at about 1.9× the pre-conflict level (3.4%) since the reopening.
+* **9 of the 10 largest daily moves fell inside the blockade.** The largest, a 15.4% fall, came on 17 Apr 2026 when the reopening of the Strait was announced. The one exception was a 9.4% fall on 6 May 2026.
+* **Physical supply moved the price more than diplomacy did.** Brent peaked at $138.21 on 7 Apr 2026, the day of the ceasefire. Prices only broke when the reopening was announced ten days later.
+* **The 2026 shock was larger but settled sooner than 2022's.** Prices rose 94% above their pre-conflict level, against 34% in 2022, yet were back at that level within about four months, against about six months in 2022.
+* **The pre-conflict trend was downward.** A linear fit from Oct 2022 to Feb 2026 gives a decline of about $6.6/bbl a year (R² = 0.57). UBS's June 2026 forecast of $80–85 sits well above that trend through mid-2027.
 
-## Technologies
-Project is created with:
-* Python version: 3.x
-* Pandas / NumPy for data manipulation
-* Matplotlib / Seaborn for data visualization
-* Jupyter Notebook
+## Data
+Daily Brent crude spot prices (FRED series [`DCOILBRENTEU`](https://fred.stlouisfed.org/series/DCOILBRENTEU), from the U.S. Energy Information Administration).
+* `Oil.csv` — 1 year of daily prices, Jul 2025 – Jul 2026
+* `5Y_Oil_Prices.csv` — 5 years of daily prices, Jul 2021 – Jul 2026
 
-## Files in Repository
-* `Oil_Prices.ipynb` - Main notebook containing data cleaning, analysis, and visualization code
-* `5Y_Oil_Prices.csv` - Historical 5-year Brent crude oil price dataset
-* `Oil.csv` - Additional historical market data
+FRED records missing days as `.`; these are dropped.
 
-## Setup & Usage
-To run this project locally, ensure you have Jupyter and Pandas installed, then open the notebook
+## Method
+* Daily returns as percentage changes in the closing price
+* Volatility as the standard deviation of daily returns before, during and after the blockade
+* Comparison of the 2026 shock with the 2022 Russia–Ukraine shock on peak size and time to return to the pre-shock price
+* Ordinary least squares fit of price against trading day for the pre-conflict decline
+
+## Limitations
+* **Two events.** Comparing 2026 with 2022 is suggestive, not statistically established.
+* **"Settled sooner" depends on the measure.** By time to return to the pre-shock price, 2026 was faster. By how quickly the premium halved after the peak, 2022 was faster (2 days against 10).
+* **The data ends on 6 Jul 2026**, only days after prices returned to pre-conflict levels, so whether that return lasted is unconfirmed.
+* **The trend is a simple linear fit** that explains just over half the variance (R² = 0.57) and leaves out supply, demand and inventory data.
+* **Volatility figures depend on the window boundaries** chosen for the blockade.
 
 ## Visualizations
 
@@ -36,3 +40,5 @@ To run this project locally, ensure you have Jupyter and Pandas installed, then 
 ![Pre-conflict trend in Brent alongside UBS's June 2026 forecast](brent_trend_ubs_forecast.png)
 
 *A linear fit over Oct 2022 – Feb 2026 shows Brent falling about $6.6/bbl a year (R² = 0.57). UBS's June 2026 forecast sits well above that trend through mid-2027 (around $80–85 against a trend value near $57), implying UBS expects prices to stay elevated.*
+
+## How to run
