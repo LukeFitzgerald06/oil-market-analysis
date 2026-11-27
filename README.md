@@ -42,3 +42,15 @@ FRED records missing days as `.`; these are dropped.
 *A linear fit over Oct 2022 – Feb 2026 shows Brent falling about $6.6/bbl a year (R² = 0.57). UBS's June 2026 forecast sits well above that trend through mid-2027 (around $80–85 against a trend value near $57), implying UBS expects prices to stay elevated.*
 
 ## How to run
+```
+pip install -r requirements.txt
+jupyter notebook Oil_Prices.ipynb
+```
+Then run all cells from the top.
+
+## Files
+* `Oil_Prices.ipynb` — analysis notebook
+* `brent-hormuz-analysis.pdf` — full write-up
+* `Oil.csv`, `5Y_Oil_Prices.csv` — price data
+* `brent_5y_comparison.png`, `brent_trend_ubs_forecast.png` — figures
+* `requirements.txt` — Python dependencies
