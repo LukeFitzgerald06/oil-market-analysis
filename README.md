@@ -7,7 +7,7 @@ How did the 2026 US–Iran conflict affect Brent crude prices and volatility, an
 ## Key findings
 * **Volatility rose 3.7× during the blockade.** The standard deviation of daily returns went from 1.8% before the conflict to 6.7% during it (28 Feb – 17 Apr 2026), and has stayed at about 1.9× the pre-conflict level (3.4%) since the reopening.
 * **9 of the 10 largest daily moves fell inside the blockade.** The largest, a 15.4% fall, came on 17 Apr 2026 when the reopening of the Strait was announced. The one exception was a 9.4% fall on 6 May 2026.
-* **Physical supply moved the price more than diplomacy did.** Brent peaked at $138.21 on 7 Apr 2026, the day of the ceasefire. Prices only broke when the reopening was announced ten days later.
+* **Both diplomacy and physical supply moved the price.** Brent peaked at $138.21 on 7 Apr 2026, the day of the ceasefire, and fell 11.6% the next day. The largest single move came ten days later: a 15.4% fall when the reopening of the Strait was announced.
 * **The 2026 shock was larger but settled sooner than 2022's.** Prices rose 94% above their pre-conflict level, against 34% in 2022, yet were back at that level within about four months, against about six months in 2022.
 * **The pre-conflict trend was downward.** A linear fit from Oct 2022 to Feb 2026 gives a decline of about $6.6/bbl a year (R² = 0.57). UBS's June 2026 forecast of $80–85 sits well above that trend through mid-2027.
 
